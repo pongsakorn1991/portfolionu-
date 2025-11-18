@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio nu</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header>หน้าหลัก</header>
+
+  <nav>
+    <a href="index.html"style="color: var(--main-orange);">หน้าหลัก</a>
+    <a href="about.html">ข้อมูลส่วนตัว</a>
+    <a href="works.html" >ผลงาน</a>
+  </nav>
+
+  <section class="hero">
+    <div class="profile">
+      <img src="profileguide.jpg" alt="Profile" class="profile-img">
+      <h1>พงศกร พุทธรัตน์</h1>
+      <h3>โรงเรียนโกรกพระ | คณะวิศวกรรมศาสตร์ | สาขาวิชาวิศวกรรมคอมพิวเตอร์ | มหาวิทยาลัยนเรศวร</h3>
+      <p class="inspire">“คิดแบบวิศวกร ทำแบบนักพัฒนา แม่นยำด้วยเหตุผล สร้างด้วยหัวใจ”</p>
+
+      <button class="contact-btn" onclick="openPopup()">ข้อมูลติดต่อเพิ่มเติม</button>
+    </div>
+  </section>
+
+  <!-- Popup -->
+  <div id="popup" class="popup">
+    <div class="popup-content">
+      <span class="close" onclick="closePopup()">&times;</span>
+      <h2>ข้อมูลติดต่อ</h2>
+      <p><strong>เบอร์โทร:</strong> 063-3945236</p>
+      <p><strong>อีเมล:</strong> pongsakorn1991za@gmail.com</p>
+      <p><strong>ที่อยู่:</strong> จังหวัดนครสวรรค์ อำเภอพยุหะคีรี ตำบลยางขาว หมู่ที่ 4 บ้านเลขที่ 39/1</p>
+      <a href="https://line.me/ti/p/kx5jvxUCQ-" class="line">LINE</a>
+      <a href="https://www.facebook.com/share/1BMC4hhLYQ/?mibextid=wwXIfr" class="fb">facebook</a>
+    </div>
+  </div>
+
+  <footer>
+    <p>BY pongsakorn puttarut</p>
+  </footer>
+
+  <script>
+    function openPopup() {
+      document.getElementById("popup").classList.add("show");
+    }
+    function closePopup() {
+      document.getElementById("popup").classList.remove("show");
+    }
+  </script>
+
+</body>
+</html>
